@@ -3,95 +3,126 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - PDF Reader - PDF Maker</title>
+    <meta name="description" content="Privacy Policy for PDF Reader - PDF Maker, Editor. Learn how your information is collected, used, and protected.">
+    <meta name="robots" content="index, follow">
+    <title>Privacy Policy - PDF Reader - PDF Maker, Editor</title>
     <style>
+        :root {
+            --primary-dark: #0569ad;
+            --text: #263445;
+            --muted: #64748b;
+            --background: #f3f7fb;
+            --surface: #ffffff;
+            --border: #e2eaf2;
+            --soft-blue: #eaf6ff;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; scroll-padding-top: 24px; }
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            line-height: 1.6;
-            color: #333333;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 30px 20px;
-            background-color: #f9f9f9;
-            scroll-behavior: smooth;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.75;
+            padding: 30px 16px;
         }
         .container {
-            background: #ffffff;
-            padding: 40px;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            max-width: 1000px;
+            margin: 0 auto;
+            background: var(--surface);
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 8px 35px rgba(30, 64, 100, 0.08);
         }
-        h1.center-title {
-            color: #1a73e8;
-            font-size: 32px;
+        .header {
+            background: linear-gradient(135deg, #087fd0, #16b6d5);
+            color: white;
+            padding: 48px 35px;
             text-align: center;
-            margin-bottom: 20px;
         }
-        h2 {
-            color: #202124;
-            margin-top: 35px;
-            font-size: 20px;
-            border-bottom: 1px solid #e0e0e0;
-            padding-bottom: 8px;
+        .header h1 { font-size: 32px; line-height: 1.3; margin-bottom: 10px; }
+        .header p { font-size: 16px; opacity: 0.95; margin: 0; }
+        .effective-date {
+            display: inline-block;
+            margin-top: 18px;
+            padding: 7px 16px;
+            background: rgba(255, 255, 255, 0.17);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            border-radius: 30px;
+            font-size: 14px;
         }
-        h3 {
-            color: #3c4043;
-            font-size: 17px;
-            margin-top: 20px;
-        }
-        p, li {
-            font-size: 15px;
-            color: #444444;
-        }
-        ul, ol {
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 8px;
-        }
-        .meta-info {
-            background: #f1f3f4;
-            padding: 15px;
-            border-radius: 6px;
-            margin-bottom: 25px;
-        }
+        .content { padding: 35px; }
+        .intro { margin-bottom: 28px; }
         .toc {
-            background: #f8f9fa;
-            border: 1px solid #dadce0;
+            background: var(--soft-blue);
+            border: 1px solid #d5ebfa;
+            border-radius: 14px;
+            padding: 24px;
+            margin: 28px 0 35px;
+        }
+        .toc h2 { font-size: 21px; color: var(--primary-dark); margin-bottom: 16px; }
+        .toc ol { columns: 2; column-gap: 35px; padding-left: 22px; margin: 0; }
+        .toc li { padding: 4px 0; margin: 0; break-inside: avoid; font-size: 14px; }
+        .toc a { color: #176a9e; text-decoration: none; }
+        .toc a:hover { text-decoration: underline; }
+        section { margin-bottom: 32px; scroll-margin-top: 20px; }
+        section h2 {
+            font-size: 22px;
+            color: var(--primary-dark);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border);
+        }
+        section h3 { font-size: 17px; color: #334b62; margin: 20px 0 8px; }
+        p { margin-bottom: 12px; }
+        ul, ol { padding-left: 25px; margin: 10px 0 16px; }
+        li { margin-bottom: 6px; }
+        a { color: var(--primary-dark); overflow-wrap: anywhere; }
+        .contact {
+            background: var(--soft-blue);
+            border: 1px solid #d5ebfa;
+            border-radius: 12px;
             padding: 20px;
-            border-radius: 6px;
-            margin-bottom: 30px;
         }
-        .toc a {
-            color: #1a73e8;
-            text-decoration: none;
+        .contact a { font-weight: 600; text-decoration: none; }
+        .footer {
+            text-align: center;
+            background: #f8fafc;
+            border-top: 1px solid var(--border);
+            padding: 22px;
+            color: var(--muted);
+            font-size: 13px;
         }
-        .toc a:hover {
-            text-decoration: underline;
-        }
-        .email-link {
-            color: #1a73e8;
-            font-weight: bold;
-            text-decoration: none;
-        }
-        .email-link:hover {
-            text-decoration: underline;
+        .footer a { text-decoration: none; }
+        @media (max-width: 650px) {
+            body { padding: 12px; }
+            .header { padding: 35px 20px; }
+            .header h1 { font-size: 25px; }
+            .content { padding: 22px 18px; }
+            .toc { padding: 19px; }
+            .toc ol { columns: 1; }
+            section h2 { font-size: 20px; }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <h1 class="center-title">Privacy Policy</h1>
-        
-        <div class="meta-info">
-            <p><strong>App Name:</strong> PDF Reader - PDF Maker</p>
-            <p><strong>Effective Date:</strong> July 24, 2026</p>
+<div class="container">
+
+    <header class="header">
+        <h1>Privacy Policy</h1>
+        <p>PDF Reader - PDF Maker, Editor</p>
+        <span class="effective-date">Effective Date: January 1, 2027</span>
+    </header>
+
+    <main class="content">
+
+        <div class="intro">
+            <p>The PDF Reader - PDF Maker, Editor app Privacy Policy outlines how we handle your data, permissions, and privacy within the app. It explains what information is collected, how features like the camera and storage are used, and how third-party services such as AdMob and Firebase may operate.</p>
+            <p>Your files and personal content remain on your device. We do not operate our own server to collect or store them. Third-party services used by the app may collect limited technical, advertising, analytics, crash-related, and approximate location information, as described in this policy.</p>
+            <p>This policy is intended to meet global privacy standards, including the GDPR and CCPA. By continuing to use the app, you agree to the terms of this Privacy Policy.</p>
         </div>
 
-        <p>The PDF Reader - PDF Maker app Privacy Policy outlines how we handle your data, permissions, and privacy within the app. It explains what information is collected (if any), how features like the camera, storage are used, and how third-party services such as AdMob and Firebase may operate. Your files and personal content remain on your device — we do not store, transmit, or share your data externally.</p>
-        <p>This policy complies with global privacy standards, including the GDPR and CCPA, to ensure full transparency. By continuing to use the app, you agree to the terms of this Privacy Policy and consent to the use of data solely for improving your experience.</p>
-
-        <div class="toc">
+        <nav class="toc">
+            <h2>Contents</h2>
             <ol>
                 <li><a href="#sec1">Interpretation and Definitions</a></li>
                 <li><a href="#sec2">Collecting and Using Your Personal Data</a></li>
@@ -110,260 +141,280 @@
                 <li><a href="#sec15">Changes to This Privacy Policy</a></li>
                 <li><a href="#sec16">Contact Us</a></li>
             </ol>
-        </div>
+        </nav>
 
-        <h2 id="sec1">1. Interpretation and Definitions</h2>
-        <h3>Interpretation</h3>
-        <p>Words with capitalized initial letters have specific meanings defined below. These definitions apply whether the terms appear in singular or plural.</p>
-        <h3>Definitions</h3>
-        <p>For the purposes of this Privacy Policy:</p>
-        <ul>
-            <li>You means the individual accessing or using the Service.</li>
-            <li>We, Us, or Our refers to the company or entity providing the Service (the app).</li>
-            <li>Application or Service means the software program named PDF Reader - PDF Maker</li>
-            <li>Personal Data means any information relating to an identified or identifiable individual.</li>
-            <li>Data Controller means the entity that determines the purposes and means of processing Personal Data (the Company).</li>
-            <li>Service Providers are third-party companies or individuals who provide services to us, such as analytics, advertising, or cloud services.</li>
-            <li>Usage Data means data collected automatically about your interaction with the app.</li>
-            <li>Country refers to the country in which the company operates.</li>
-            <li>GDPR refers to the European Union’s General Data Protection Regulation.</li>
-            <li>CCPA refers to the California Consumer Privacy Act.</li>
-        </ul>
+        <section id="sec1">
+            <h2>1. Interpretation and Definitions</h2>
+            <h3>Interpretation</h3>
+            <p>Words with capitalized initial letters have specific meanings defined below. These definitions apply whether the terms appear in singular or plural.</p>
+            <h3>Definitions</h3>
+            <p>For the purposes of this Privacy Policy:</p>
+            <ul>
+                <li><strong>You</strong> means the individual accessing or using the Service.</li>
+                <li><strong>We, Us, or Our</strong> refers to the company or entity providing the Service (the app).</li>
+                <li><strong>Application or Service</strong> means the software program named PDF Reader - PDF Maker, Editor.</li>
+                <li><strong>Personal Data</strong> means any information relating to an identified or identifiable individual.</li>
+                <li><strong>Data Controller</strong> means the entity that determines the purposes and means of processing Personal Data (the Company).</li>
+                <li><strong>Service Providers</strong> are third-party companies or individuals who provide services to us, such as analytics, advertising, or cloud services.</li>
+                <li><strong>Usage Data</strong> means data collected automatically about your interaction with the app.</li>
+                <li><strong>Country</strong> refers to the country in which the company operates.</li>
+                <li><strong>GDPR</strong> refers to the European Union’s General Data Protection Regulation.</li>
+                <li><strong>CCPA</strong> refers to the California Consumer Privacy Act.</li>
+            </ul>
+        </section>
 
-        <h2 id="sec2">2. Collecting and Using Your Personal Data</h2>
-        <p>We do not directly collect personally identifiable information such as your name, address, personal documents, or stored files. However, to provide the full functionality of the app, we may request access to certain device features and data with your explicit permission. These permissions are used solely to provide app features and are not used to collect, upload, or share your personal content.</p>
-        <p>We may request access to the following:</p>
-        
-        <h3>Camera</h3>
-        <p>Used for capturing images for document scanning, converting images into PDF documents, editing PDF-related images, and extracting text from images using OCR (Optical Character Recognition) technology. All image processing occurs locally on your device. No photos or scanned documents are uploaded or stored by us.</p>
-        
-        <h3>All Files Access / Storage Permission</h3>
-        <p>Depending on your Android OS version, our app may request storage permissions (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, or MANAGE_EXTERNAL_STORAGE) to enable core document management features across your device storage (including Documents, Download, and SD card directories).</p>
-        <p>This permission allows you to:</p>
-        <ul>
-            <li>View and manage PDF files stored on your device</li>
-            <li>Rename, delete, merge, split, print, encrypt, decrypt, and share PDF files</li>
-            <li>Create PDF documents from images, text or scan.</li>
-            <li>Import and export PDF files</li>
-            <li>Save generated PDFs, images, and ZIP files to device storage</li>
-            <li>Automatically scan and display local device images within a built-in custom gallery interface for seamless selection</li>
-        </ul>
-        <p>Granting this permission is completely optional and fully controlled by you. You may choose whether to allow or deny access. If permission is denied, some file management features may be limited, but basic functionality of the app may still remain available through Android’s built-in file picker system.</p>
-        <p>This permission is used only for core file management features such as browsing, organizing, and editing PDF files across device storage. The app follows Google Play’s “All files access” policy and requests this permission only when required. Users can still use basic functionality through system file picker without granting this permission.</p>
-        <p>This permission is not used for accessing media files unrelated to user-initiated actions. We do not access, collect, upload, analyze, or share your files or file contents. All file operations are performed locally on your device.</p>
+        <section id="sec2">
+            <h2>2. Collecting and Using Your Personal Data</h2>
+            <p>We do not directly collect personally identifiable information such as your name, address, personal documents, or stored files. However, to provide the full functionality of the app, we may request access to certain device features and data with your explicit permission. These permissions are used solely to provide app features and are not used to collect, upload, or share your personal content.</p>
+            <p>We may request access to the following:</p>
 
-        <h3>Photos & Videos Access via System Picker</h3>
-        <p>Our app utilizes Android’s built-in, secure storage access framework (ACTION_OPEN_DOCUMENT) when you intentionally choose to load local images.This occurs when utilizing features such as converting images to PDF, editing PDF documents, or extracting text from images .</p>
-        <p>Through this native system framework, the app does not look at your gallery directly. Instead, Android launches its own secure system file browser window. You retain full control and manually tap only the specific images you wish to bring into the app. Alternatively, if you choose to grant "All Files Access", images can be loaded directly as local file documents.</p>
-        <p>No photos, media streams, or image files are uploaded, stored, or shared by us. All image-to-PDF compilation and processing operations are executed strictly on-device and offline.</p>
+            <h3>Camera</h3>
+            <p>Used for capturing images for document scanning, converting images into PDF documents, editing PDF-related images, and extracting text from images using OCR (Optical Character Recognition) technology. All image processing occurs locally on your device. No photos or scanned documents are uploaded or stored by us.</p>
 
-        <h3>Internet & Network State</h3>
-        <p>Used for:</p>
-        <ul>
-            <li>Displaying advertisements through Google AdMob</li>
-            <li>Downloading PDF or image files from external links (such as Google Drive or direct URLs)</li>
-            <li>Supporting Firebase services such as analytics, crash reporting, and remote configuration</li>
-        </ul>
-        <p>Third-party services such as AdMob and Firebase may collect limited device or usage information according to their own privacy policies.</p>
+            <h3>All Files Access / Storage Permission</h3>
+            <p>Depending on your Android OS version, our app may request storage permissions (READ_EXTERNAL_STORAGE, WRITE_EXTERNAL_STORAGE, or MANAGE_EXTERNAL_STORAGE) to enable core document management features across your device storage (including Documents, Download, and SD card directories).</p>
+            <p>This permission allows you to:</p>
+            <ul>
+                <li>View and manage PDF files stored on your device</li>
+                <li>Rename, delete, merge, split, print, encrypt, decrypt, and share PDF files</li>
+                <li>Create PDF documents from images, text, or scans</li>
+                <li>Import and export PDF files</li>
+                <li>Save generated PDFs, images, and ZIP files to device storage</li>
+                <li>Automatically scan and display local device images within a built-in custom gallery for easy selection</li>
+            </ul>
+            <p>Granting this permission is completely optional and fully controlled by you. You may choose whether to allow or deny access. If permission is denied, some file management features may be limited, but basic functionality may still remain available through Android’s built-in file picker.</p>
+            <p>This permission is used only for core file management features such as browsing, organizing, and editing PDF files across device storage. The app follows Google Play’s “All files access” policy and requests this permission only when required.</p>
+            <p>This permission is not used for accessing media files unrelated to user-initiated actions. We do not access, collect, upload, analyze, or share your files or file contents. All file operations are performed locally on your device.</p>
 
-        <h3>Media/Documents Access</h3>
-        <p>Used for importing images or text files, converting them into PDF documents, and extracting text or images from existing PDF files.</p>
-        <p>All document and media processing is performed locally on your device.</p>
+            <h3>Photos &amp; Videos Access via System Picker</h3>
+            <p>Our app uses Android’s built-in, secure storage access framework (ACTION_OPEN_DOCUMENT) when you choose to load local images, for example when converting images to PDF, editing PDF documents, or extracting text from images.</p>
+            <p>Through this system framework, the app does not look at your gallery directly. Android opens its own secure file browser, and you select only the images you wish to bring into the app. If you choose to grant “All Files Access”, images can be loaded directly as local files.</p>
+            <p>No photos, media, or image files are uploaded, stored, or shared by us. All image-to-PDF processing is performed on your device and offline.</p>
 
-        <h3>Local Processing</h3>
-        <p>We do not upload, store, or share your PDFs, images, text, or personal documents on any external server. All processing and file management operations are handled locally on your device.</p>
+            <h3>Internet &amp; Network State</h3>
+            <p>Used for:</p>
+            <ul>
+                <li>Displaying advertisements through Google AdMob</li>
+                <li>Downloading PDF or image files from external links (such as Google Drive or direct URLs)</li>
+                <li>Supporting Firebase services such as analytics, crash reporting, and remote configuration</li>
+            </ul>
+            <p>Third-party services such as AdMob and Firebase may collect limited device, usage, or approximate location information according to their own privacy policies.</p>
 
-        <h3>No Sale of Data</h3>
-        <p>We do not sell, rent, or share your personal data or files with third parties for marketing purposes.</p>
+            <h3>Media/Documents Access</h3>
+            <p>Used for importing images or text files, converting them into PDF documents, and extracting text or images from existing PDF files. All document and media processing is performed locally on your device.</p>
 
-        <h2 id="sec3">3. User Consent for Permissions</h2>
-        <p>We request permissions such as storage, camera only to enable related features in the app. You can decline these permissions; however, some features may be limited or unavailable without the necessary permissions.</p>
+            <h3>Local Processing</h3>
+            <p>We do not upload, store, or share your PDFs, images, text, or personal documents on any external server. All processing and file management operations are handled locally on your device.</p>
 
-        <h2 id="sec4">4. Use of Special Permissions</h2>
-        <h3>MANAGE_EXTERNAL_STORAGE Permission (All Files Access)</h3>
-        <p>Our app requests the MANAGE_EXTERNAL_STORAGE permission to enable essential document management features. This permission is fully user-controlled and can be granted or denied at any time.</p>
-        <p>If granted, it allows the app to access and manage PDF files across device storage and automatically load compatible local images into an integrated custom gallery. If denied, the app bypasses full storage indexing completely, and users can instead select specific media manually using Android’s secure system file picker.</p>
-        <p>We do not collect, upload, or transmit any files or file contents. All operations are performed locally on your device.</p>
+            <h3>No Sale of Your Files</h3>
+            <p>We do not sell or rent your files or personal documents, and we do not share them with third parties for marketing purposes.</p>
+        </section>
 
-        <h2 id="sec5">5. Data Retention Policy</h2>
-        <p>All files and data (such as PDFs, images, or text) remain on your device until you choose to delete them. We do not keep copies of your files or data after you delete them. We do not retain any personal data or documents on our servers.</p>
+        <section id="sec3">
+            <h2>3. User Consent for Permissions</h2>
+            <p>We request permissions such as storage and camera only to enable related features in the app. You can decline these permissions; however, some features may be limited or unavailable without them.</p>
+        </section>
 
-        <h2 id="sec6">6. Feedback-Related Device Information</h2>
-        <p>When you choose to send feedback through the app (e.g., via email), we may collect certain non-personal device information to help troubleshoot issues and improve your experience. This information is only included if you manually send a feedback message from the app.</p>
-        <p>The feedback email may include:</p>
-        <ul>
-            <li>App version and build number</li>
-            <li>Device model (e.g., Samsung SM-A125F)</li>
-            <li>Android version (e.g., Android 11)</li>
-            <li>Screen resolution and screen density (DPI)</li>
-            <li>Available RAM and memory info</li>
-            <li>Language and locale settings (e.g., en_US)</li>
-            <li>Time zone (e.g.,London/Europe)</li>
-            <li>Screen Specifications (Width, Height, and Density/DPI)</li>
-            <li>Memory Info (Max Allocated RAM)</li>
-            <li>Regional Settings (Locale and Time Zone ID)</li>
-        </ul>
-        <ul>
-            <li>This information is only shared if you voluntarily choose to send it via email.</li>
-            <li>We do not store, track, or sell this data. It is used solely for debugging and support purposes based on your request.</li>
-        </ul>
+        <section id="sec4">
+            <h2>4. Use of Special Permissions</h2>
+            <h3>MANAGE_EXTERNAL_STORAGE Permission (All Files Access)</h3>
+            <p>Our app requests the MANAGE_EXTERNAL_STORAGE permission to enable essential document management features. This permission is fully user-controlled and can be granted or denied at any time.</p>
+            <p>If granted, it allows the app to access and manage PDF files across device storage and load compatible local images into the built-in gallery. If denied, the app does not index full storage, and you can instead select files manually using Android’s secure system file picker.</p>
+            <p>We do not collect, upload, or transmit any files or file contents. All operations are performed locally on your device.</p>
+        </section>
 
-        <h2 id="sec7">7. Third-Party Services and SDKs</h2>
-        <p>To provide better functionality, improve user experience, support app performance monitoring, and enable monetization, our app uses third-party services and Software Development Kits (SDKs). These services may collect and process certain data according to their own privacy policies. We recommend reviewing their respective privacy policies for more information.<br>
-        Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></p>
-        
-        <h3>Services Used in Our App</h3>
-        
-        <h3>AdMob (Google)</h3>
-        <p>We use Google AdMob to display advertisements within the app. AdMob may collect and process the following types of data:</p>
-        <ul>
-            <li>Device identifiers (such as Android Advertising ID)</li>
-            <li>Ad interaction data (such as impressions, clicks, and frequency)</li>
-            <li>General app usage and performance data (such as session duration and crash-related data)</li>
-        </ul>
-        <p><strong>Ad Personalization:</strong><br>
-        AdMob may serve either personalized or non-personalized ads depending on:</p>
-        <ul>
-            <li>Your consent</li>
-            <li>Your device settings</li>
-        </ul>
-        <p>You can opt out of personalized advertising through:</p>
-        <ul>
-            <li>Device Settings (Ads → “Opt out of Ads Personalization”)</li>
-            <li>Google Ads Settings: <a href="https://adssettings.google.com" target="_blank">https://adssettings.google.com</a></li>
-        </ul>
-        <p>AdMob Privacy Policy: <a href="https://support.google.com/admob/answer/6128543" target="_blank">https://support.google.com/admob/answer/6128543</a></p>
+        <section id="sec5">
+            <h2>5. Data Retention Policy</h2>
+            <p>All files and data (such as PDFs, images, or text) remain on your device until you choose to delete them. We do not keep copies of your files or data after you delete them. We do not retain any personal data or documents on our servers.</p>
+            <p>Information collected by third-party services is retained according to their own policies.</p>
+        </section>
 
-        <h3>Firebase (Google)</h3>
-        <p>We use Firebase services to improve app performance, stability, and user experience. Firebase helps us understand how the app is used, detect crashes, and remotely manage certain configurations.</p>
-        <p>We use the following Firebase services:</p>
-        
-        <h3>Firebase Analytics</h3>
-        <p>Used to collect anonymous usage data to understand app performance and feature usage.<br>
-        Firebase Analytics Privacy Policy: <a href="https://firebase.google.com/policies/analytics" target="_blank">https://firebase.google.com/policies/analytics</a></p>
-        <p>Collected data may include:</p>
-        <ul>
-            <li>App usage events (e.g., screen views, feature usage)</li>
-            <li>Device type and operating system version</li>
-            <li>Language and region settings</li>
-        </ul>
+        <section id="sec6">
+            <h2>6. Feedback-Related Device Information</h2>
+            <p>When you choose to send feedback through the app (for example, by email), certain device information may be included to help troubleshoot issues. It is shared only if you manually send the feedback message.</p>
+            <p>The feedback email may include:</p>
+            <ul>
+                <li>Your written feedback and selected issue type</li>
+                <li>Images you choose to attach</li>
+                <li>App version and build number</li>
+                <li>Device model (for example, Samsung SM-A125F)</li>
+                <li>Android version</li>
+                <li>Screen width, height, and density (DPI)</li>
+                <li>Memory information</li>
+                <li>Language, locale, and time zone</li>
+            </ul>
+            <p>We do not sell this information. It is used only for debugging and support.</p>
+        </section>
 
-        <h3>Firebase Crashlytics</h3>
-        <p>Used to collect crash reports and diagnostic information to help identify and fix app errors.<br>
-        Crashlytics may collect:</p>
-        <ul>
-            <li>Crash logs</li>
-            <li>Device state at the time of crash</li>
-            <li>App version and device model</li>
-        </ul>
-        <p>Firebase Crashlytics Privacy Policy: <a href="https://firebase.google.com/support/privacy" target="_blank">https://firebase.google.com/support/privacy</a></p>
+        <section id="sec7">
+            <h2>7. Third-Party Services and SDKs</h2>
+            <p>Our app uses third-party services and Software Development Kits (SDKs) to provide features, monitor performance, and earn revenue through ads. These services may collect and process certain data according to their own privacy policies.</p>
+            <p>Google Privacy Policy: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a></p>
 
-        <h3>Cookies and Tracking Technologies</h3>
-        <p>Some third-party services (such as AdMob and Firebase) may use cookies or similar technologies to:</p>
-        <ul>
-            <li>Deliver advertisements</li>
-            <li>Measure app performance</li>
-            <li>Analyze usage statistics</li>
-        </ul>
-        <p>These technologies do not directly collect personal information without user consent. You may manage or restrict these features through your device or Google settings.</p>
+            <h3>AdMob (Google)</h3>
+            <p>We use Google AdMob to display advertisements within the app. AdMob may collect and process:</p>
+            <ul>
+                <li>Device identifiers (such as Android Advertising ID)</li>
+                <li>IP address, which may be used to estimate your approximate location</li>
+                <li>Ad interaction data (such as impressions, clicks, and frequency)</li>
+                <li>General app usage and performance data (such as session duration and crash-related data)</li>
+            </ul>
+            <p><strong>Ad Personalization:</strong> AdMob may serve personalized or non-personalized ads depending on:</p>
+            <ul>
+                <li>Your consent (managed through Google User Messaging Platform where required)</li>
+                <li>Your device settings</li>
+            </ul>
+            <p>You can opt out of personalized advertising through:</p>
+            <ul>
+                <li>Device Settings (Ads → “Opt out of Ads Personalization”)</li>
+                <li>Google Ads Settings: <a href="https://adssettings.google.com" target="_blank" rel="noopener noreferrer">https://adssettings.google.com</a></li>
+            </ul>
+            <p>AdMob Privacy Policy: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">https://support.google.com/admob/answer/6128543</a></p>
 
-        <h3>In-App Updates</h3>
-        <p>Our app uses Google Play In-App Updates feature to ensure users can access the latest version of the app.This process is provided by Google Play and may collect device-related information such as app version, device metadata, and installed module information.</p>
-        <p>This data is used only to determine update availability and is not used to identify users.<br>
-        No personal data is collected, stored, or shared by our app through this feature.</p>
+            <h3>Firebase (Google)</h3>
+            <p>We use Firebase services to improve app performance, stability, and user experience, including remote configuration of certain app settings.</p>
 
-        <h3>In-App Reviews</h3>
-        <p>Our app uses the Google Play In-App Review API to let users provide feedback and rate the app without leaving the application interface. This service is provided by Google Play and may collect limited device-related technical information (such as app version and device metadata) to check review eligibility and manage API quotas.<br>
-        No personal data is collected, stored, or shared by our app through this feature.</p>
-        <p>Google processes this data in accordance with the Google Privacy Policy.</p>
+            <h3>Firebase Analytics</h3>
+            <p>Used to collect usage data to understand app performance and feature usage. Collected data may include:</p>
+            <ul>
+                <li>App usage events (such as screen views and feature usage)</li>
+                <li>Device type and operating system version</li>
+                <li>Language and region settings</li>
+                <li>Approximate location derived from your IP address</li>
+            </ul>
+            <p>Privacy information: <a href="https://firebase.google.com/policies/analytics" target="_blank" rel="noopener noreferrer">https://firebase.google.com/policies/analytics</a></p>
 
-        <h3>Locally Used Libraries (No Data Collection)</h3>
-        <p>The following components operate entirely on your device and do not collect, store, or transmit any personal data:</p>
-        <ul>
-            <li>Image loading and display</li>
-            <li>Image cropping and editing</li>
-            <li>OCR (text extraction from images)</li>
-            <li>Image selection and camera capture</li>
-            <li>PDF creation, editing, and rendering</li>
-            <li>File management and document processing</li>
-            <li>User interface animations and enhancements</li>
-        </ul>
+            <h3>Firebase Crashlytics</h3>
+            <p>Used to collect crash reports and diagnostic information to help identify and fix app errors. Crashlytics may collect:</p>
+            <ul>
+                <li>Crash logs</li>
+                <li>Device state at the time of the crash</li>
+                <li>App version and device model</li>
+            </ul>
+            <p>Privacy information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></p>
 
-        <h2 id="sec8">8. Data Safety Summary</h2>
-        <ul>
-            <li>Personal data collected: None</li>
-            <li>Files and images accessed: Yes (processed locally only on the device)</li>
-            <li>App activity: Yes (analytics via Firebase)</li>
-            <li>Device or IDs: Yes (AdMob advertising ID)</li>
-            <li>Crash logs: Yes (Firebase Crashlytics)</li>
-        </ul>
-        <p>No personal files, images, PDFs, or documents are uploaded, stored, or shared by the app.</p>
+            <h3>Google ML Kit (Text Recognition)</h3>
+            <p>Used to read text from images. Your images are processed on your device. ML Kit may collect device information, app information, and performance data for diagnostics and usage analytics.</p>
+            <p>More information: <a href="https://developers.google.com/ml-kit/android-data-disclosure" target="_blank" rel="noopener noreferrer">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
 
-        <h2 id="sec9">9. International Users / Data Transfers</h2>
-        <p>All data processing happens locally on your device. We do not transfer your personal data outside your device or country.</p>
+            <h3>Cookies and Tracking Technologies</h3>
+            <p>Some third-party services (such as AdMob and Firebase) may use cookies or similar technologies to:</p>
+            <ul>
+                <li>Deliver advertisements</li>
+                <li>Measure app performance</li>
+                <li>Analyze usage statistics</li>
+            </ul>
+            <p>Where required by law, your consent is requested. You may manage or restrict these features through your device or Google settings.</p>
 
-        <h2 id="sec10">10. GDPR Privacy (European Users)</h2>
-        <p>If you are located in the European Economic Area (EEA), you have certain rights under the General Data Protection Regulation (GDPR) regarding your personal data, even though our app does not directly collect personal information by default.</p>
-        <p>You have the right to:</p>
-        <ul>
-            <li>Access any personal data we may hold (if applicable)</li>
-            <li>Request correction of inaccurate or incomplete data</li>
-            <li>Request deletion of your data (right to be forgotten)</li>
-            <li>Object to or restrict how we process your data</li>
-            <li>Withdraw consent at any time, where applicable</li>
-        </ul>
-        <ul>
-            <li>Note: Our app operates primarily offline and processes most data locally on your device (e.g., PDF files, images, OCR). We do not store or transmit your personal content to external servers.</li>
-            <li>To exercise any of your GDPR rights, please contact us at: <a href="mailto:pdfreader.support@gmail.com" class="email-link">pdfreader.support@gmail.com</a></li>
-        </ul>
-        <p>We will respond to your request in accordance with applicable data protection laws.</p>
+            <h3>In-App Updates</h3>
+            <p>Our app uses Google Play In-App Updates so you can get the latest version. Google Play may collect device-related information such as app version, device metadata, and installed module information. This data is used to determine update availability and not to identify users.</p>
 
-        <h2 id="sec11">11. CCPA Privacy (California Users)</h2>
-        <p>If you are a resident of California, you have rights under the California Consumer Privacy Act (CCPA) regarding how your personal data is handled.</p>
-        <p>As per the CCPA, you have the right to:</p>
-        <ul>
-            <li>Know what categories of personal data we collect and how we use it</li>
-            <li>Request deletion of any personal data we may hold (if applicable)</li>
-            <li>Opt out of the sale of personal data (Note: We do not sell personal data to anyone)</li>
-        </ul>
-        <ul>
-            <li>Our app does not collect personal information by default. All file operations are performed locally on your device and are not transmitted or stored by us.</li>
-            <li>To make a CCPA-related request, please contact us at: <a href="mailto:pdfreader.support@gmail.com" class="email-link">pdfreader.support@gmail.com</a></li>
-        </ul>
-        <p>We will respond in accordance with CCPA requirements.</p>
+            <h3>In-App Reviews</h3>
+            <p>Our app uses the Google Play In-App Review API so you can rate the app without leaving it. Google Play may collect limited technical information (such as app version and device metadata) to check review eligibility and manage quotas. Google processes this data in accordance with the Google Privacy Policy.</p>
 
-        <h2 id="sec12">12. Children’s Privacy</h2>
-        <p>Our app is intended for users aged 16 and older. We do not knowingly collect, store, or process personal information from children under the age of 13.</p>
-        <p>Most app features operate entirely on the user’s device, and we do not upload or store personal files on external servers.</p>
-        <p>If you are a parent or guardian and believe that a child under 13 has provided personal information through the app or related services, please contact us so we can review and address the situation appropriately.</p>
-        <p>Any locally stored app data can also be removed at any time by uninstalling the app or clearing the app’s storage through the device settings.</p>
-        <p>For any concerns, please contact us at: <a href="mailto:pdfreader.support@gmail.com" class="email-link">pdfreader.support@gmail.com</a></p>
+            <h3>Locally Used Libraries</h3>
+            <p>The following components run on your device and do not send your content anywhere:</p>
+            <ul>
+                <li>Image loading and display</li>
+                <li>Image cropping and editing</li>
+                <li>Image selection and camera capture</li>
+                <li>PDF creation, editing, and rendering</li>
+                <li>File management and document processing</li>
+                <li>User interface animations</li>
+            </ul>
+        </section>
 
-        <h2 id="sec13">13. Links to Other Websites</h2>
-        <p>Our app may contain links to external websites or third-party services, such as:</p>
-        <ul>
-            <li>Advertisers’ websites</li>
-            <li>Support or update pages</li>
-            <li>Third-party service providers</li>
-        </ul>
-        <p>We do not control and are not responsible for the content, privacy practices, or data collection policies of these external sites. We encourage you to review the privacy policies of any websites or services you visit through our app.</p>
+        <section id="sec8">
+            <h2>8. Data Safety Summary</h2>
+            <ul>
+                <li><strong>Personal data collected by us on our servers:</strong> None</li>
+                <li><strong>Files and images accessed:</strong> Yes (processed locally on the device)</li>
+                <li><strong>Location:</strong> The app does not use GPS. Third-party services may estimate your approximate location from your IP address.</li>
+                <li><strong>App activity:</strong> Yes (analytics via Firebase and ad interactions)</li>
+                <li><strong>Device or other IDs:</strong> Yes (advertising ID)</li>
+                <li><strong>Crash logs and diagnostics:</strong> Yes (Firebase Crashlytics and Google SDKs)</li>
+            </ul>
+            <p>No personal files, images, PDFs, or documents are uploaded, stored, or shared by the app.</p>
+        </section>
 
-        <h2 id="sec14">14. Data Security</h2>
-        <p>We value your trust and are committed to protecting your data.</p>
-        <p>All file operations (such as viewing, editing, merging, splitting PDFs) and feedback processing happen locally on your device.</p>
-        <p>We do not upload, store, or share your files or system information on any external servers.</p>
-        <p>However, please understand that no method of electronic storage or transmission can be guaranteed to be 100% secure. While we strive to use commercially acceptable means to protect your data, we cannot ensure absolute security.</p>
+        <section id="sec9">
+            <h2>9. International Users / Data Transfers</h2>
+            <p>Your files are processed on your device. We do not transfer them elsewhere. Information collected by third-party services, such as Google, may be processed on servers located in other countries, according to their privacy policies.</p>
+        </section>
 
-        <h2 id="sec15">15. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy periodically to reflect changes in our app, legal requirements, or industry standards.</p>
-        <p>Any significant updates will be communicated through the app itself or in the update release notes.</p>
-        <p>We encourage you to review this Privacy Policy regularly to stay informed of how we protect your data and use your information.</p>
-        <p>Your continued use of the app after any updates constitutes your acceptance of the revised policy.</p>
+        <section id="sec10">
+            <h2>10. GDPR Privacy (European Users)</h2>
+            <p>If you are located in the European Economic Area (EEA), you have certain rights under the General Data Protection Regulation (GDPR) regarding your personal data.</p>
+            <p>You have the right to:</p>
+            <ul>
+                <li>Access any personal data we may hold (if applicable)</li>
+                <li>Request correction of inaccurate or incomplete data</li>
+                <li>Request deletion of your data (right to be forgotten)</li>
+                <li>Object to or restrict how your data is processed</li>
+                <li>Withdraw consent at any time, where applicable</li>
+            </ul>
+            <p>To exercise your GDPR rights, contact us at: <a href="mailto:pdfreader.support@gmail.com">pdfreader.support@gmail.com</a></p>
+            <p>We will respond to your request in accordance with applicable data protection laws.</p>
+        </section>
 
-        <h2 id="sec16">16. Contact Us</h2>
-        <p>If you have any questions, requests, or concerns regarding this Privacy Policy or your data privacy, please feel free to contact us at:</p>
-        <p>Email: <a href="mailto:pdfreader.support@gmail.com" class="email-link">pdfreader.support@gmail.com</a></p>
-        <p>We strive to respond to all inquiries promptly and help resolve any issues you may have.</p>
-    </div>
+        <section id="sec11">
+            <h2>11. CCPA Privacy (California Users)</h2>
+            <p>If you are a resident of California, you have rights under the California Consumer Privacy Act (CCPA), including the right to:</p>
+            <ul>
+                <li>Know what categories of personal data are collected and how they are used</li>
+                <li>Request deletion of personal data we may hold (if applicable)</li>
+                <li>Opt out of the sale or sharing of personal data (we do not sell your personal data; you can limit ad personalization as described in Section 7)</li>
+            </ul>
+            <p>To make a CCPA request, contact us at: <a href="mailto:pdfreader.support@gmail.com">pdfreader.support@gmail.com</a></p>
+        </section>
+
+        <section id="sec12">
+            <h2>12. Children’s Privacy</h2>
+            <p>Our app is intended for users aged 16 and older. We do not knowingly collect, store, or process personal information from children under the age of 13.</p>
+            <p>If you are a parent or guardian and believe that a child under 13 has provided personal information through the app or related services, please contact us so we can review and address it.</p>
+            <p>Locally stored app data can be removed at any time by uninstalling the app or clearing its storage in device settings.</p>
+        </section>
+
+        <section id="sec13">
+            <h2>13. Links to Other Websites</h2>
+            <p>Our app may contain links to external websites or services, such as:</p>
+            <ul>
+                <li>Advertisers’ websites</li>
+                <li>Support or update pages</li>
+                <li>Third-party service providers</li>
+            </ul>
+            <p>We do not control and are not responsible for the content or privacy practices of these external sites. We encourage you to review their privacy policies.</p>
+        </section>
+
+        <section id="sec14">
+            <h2>14. Data Security</h2>
+            <p>We value your trust and are committed to protecting your data.</p>
+            <p>All file operations (such as viewing, editing, merging, and splitting PDFs) happen locally on your device. We do not upload, store, or share your files on any external servers.</p>
+            <p>However, no method of electronic storage or transmission can be guaranteed to be 100% secure.</p>
+        </section>
+
+        <section id="sec15">
+            <h2>15. Changes to This Privacy Policy</h2>
+            <p>We may update this Privacy Policy periodically to reflect changes in our app, legal requirements, or industry standards. Changes will be published on this page with an updated Effective Date, and significant updates may be mentioned in the release notes.</p>
+            <p>Your continued use of the app after any update means you accept the revised policy.</p>
+        </section>
+
+        <section id="sec16">
+            <h2>16. Contact Us</h2>
+            <p>If you have any questions or concerns about this Privacy Policy, please contact us:</p>
+            <div class="contact">
+                <strong>Email:</strong>
+                <a href="mailto:pdfreader.support@gmail.com">pdfreader.support@gmail.com</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2027 PDF Reader - PDF Maker, Editor. All rights reserved.</p>
+        <p>For privacy-related questions: <a href="mailto:pdfreader.support@gmail.com">Contact Us</a></p>
+    </footer>
+
+</div>
 </body>
 </html>
